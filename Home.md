@@ -14,7 +14,7 @@ Sourcecode: [https://github.com/sparkfun/OpenLog](https://github.com/sparkfun/Op
 ***
 
 ## Prototyping Hardware
-#Plexiglas: [http://www.plexiglas-shop.com/DE/de/index.htm](http://www.plexiglas-shop.com/DE/de/index.htm)
+### Plexiglas: [http://www.plexiglas-shop.com/DE/de/index.htm](http://www.plexiglas-shop.com/DE/de/index.htm)
 
 ***
 
